@@ -22,4 +22,4 @@ streamlit==1.67.0
 # Explicit security floor: Pillow 13 repairs the October 2026 advisories.
 # Streamlit 1.66.1 permits Pillow 13 (1.65.0 had pillow<13).
 pillow==13.0.0
-plotly==7.1.0
+plotly==7.2.0
