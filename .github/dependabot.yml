@@ -26,6 +26,10 @@ updates:
       - dependency-name: joblib
       - dependency-name: shap
       - dependency-name: optuna
+      # mlflow 3.18.x requires cryptography<51, so a 51.x pin cannot install alongside it. The pin is
+      # here only to carry a security fix; advisories still open PRs. Drop this once mlflow allows 51.
+      - dependency-name: cryptography
+        versions: [">=51"]
 
     # Grouped by what breaks together, so one failing bump does not sink the rest (a single group
     # of 22 updates failed as a whole and could be neither merged nor split).
@@ -51,3 +55,9 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # The base image's Python minor version is tied to the pinned numerics stack (no wheels for a newer
+    # interpreter means a source build, which the slim image cannot do) and to the 3.11 CI matrix.
+    # Moving it is a measured act like the numerics pins above; patch updates still come through.
+    ignore:
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
