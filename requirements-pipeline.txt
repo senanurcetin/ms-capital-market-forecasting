@@ -10,8 +10,8 @@ mlflow==3.18.1
 pandera==0.36.0
 tqdm==4.70.1
 kaggle==2.2.5
-google-cloud-bigquery==3.47.0
-google-cloud-bigquery-storage==2.43.0
+google-cloud-bigquery==3.47.2
+google-cloud-bigquery-storage==2.44.0
 db-dtypes==1.9.0
 # Transitive (google-auth, mlflow), pinned only to carry a security fix: 49.x has PYSEC-2026-3552.
 cryptography==50.0.2
