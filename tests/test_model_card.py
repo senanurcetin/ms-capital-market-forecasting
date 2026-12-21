@@ -64,3 +64,12 @@ def test_sequence_model_result_matches_the_export():
                    f"{p['ci_high']:+.4f}"):
         assert has(figure), figure
     assert "has not been tried" not in CARD, "the card still says the sequence model is untried"
+
+
+def test_historical_blend_score_is_not_presented_as_unbiased():
+    """The blend weights were fitted on the folds they were scored on, so its row must say so."""
+    mean = load("walkforward_summary.json")["ensemble"]["stability"]["mean"]
+    rows = [line for line in CARD.splitlines() if line.startswith("|") and f"{mean:+.5f}" in line]
+    assert len(rows) == 1
+    assert "optimistic" in rows[0]
+    assert "honest internal estimate" not in rows[0]
