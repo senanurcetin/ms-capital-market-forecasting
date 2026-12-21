@@ -46,7 +46,7 @@ derived aggregates and a 4,970-row feature sample drawn evenly across all months
 
 | | cosine | note |
 |---|---:|---|
-| Walk-forward CV, ensemble, mean of 5 folds | **+0.14088** | the honest internal estimate; fold-to-fold std 0.00413 |
+| Walk-forward CV, ensemble, mean of 5 folds | **+0.14088** | historical same-fold fitted-blend diagnostic; optimistic, not an unbiased estimate; fold-to-fold std 0.00413 |
 | Walk-forward CV, LightGBM | +0.13869 | std 0.00332 |
 | Hold-out, months 65-70, LightGBM | +0.15171 | measured once, but a lucky period (83rd percentile of difficulty) |
 | **Leaderboard, shipped ensemble** | **+0.129** | rank 141 of 204; median 0.137, best 0.172 (captured 2026-09-10) |
