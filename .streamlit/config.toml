@@ -6,7 +6,7 @@
 # a reader who switches to light in Streamlit's own settings should get a designed page
 # rather than the stock blue - and on a projector or a printout, light is the readable one.
 #
-# NEXUS 2.0 identity: midnight, cyan, blue, lavender and violet.
+# NEXUSENA 2.0 identity: midnight, cyan, blue, lavender and violet.
 # Native light/dark surfaces remain authoritative, including the System theme choice.
 
 [theme]

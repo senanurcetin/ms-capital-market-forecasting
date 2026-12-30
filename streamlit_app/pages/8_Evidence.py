@@ -11,7 +11,7 @@ from src.evaluation.evidence import audit
 
 from streamlit_app.lib import BUNDLED, find, page_header
 
-st.set_page_config(page_title="MSCapital · NEXUS Evidence", page_icon=":material/fact_check:", layout="wide")
+st.set_page_config(page_title="MSCapital · NEXUSENA Evidence", page_icon=":material/fact_check:", layout="wide")
 page_header("Research evidence", "Source provenance, model identity and reproducibility")
 
 st.info(

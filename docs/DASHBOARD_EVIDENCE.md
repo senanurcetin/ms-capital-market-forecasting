@@ -1,17 +1,17 @@
 # Dashboard evidence and model boundaries
 
-**Source status reviewed:** 22 October 2026. **Owner-supplied Streamlit screenshots:** 6 November 2026.
-This document separates historical source/model measurements, user-provided UI images and
+**Source status reviewed:** 22 October 2026. **Streamlit screenshots:** local run, 30 December 2026.
+This document separates historical source/model measurements, UI images and
 unverified exact-commit deployment status. [Latest recorded checks](VERIFICATION.md).
 
 ## What is established
 
 - The old seven-page source-rendered screenshot has been removed. The three
-  [owner-supplied Streamlit captures](assets/streamlit-overview-20261106.png)
-  show the Overview, [Market state](assets/streamlit-market-state-20261106.png)
-  and [Pipeline](assets/streamlit-pipeline-20261106.png) portions of the actual
-  application UI on 6 November 2026. They are not AI mockups. Their visual provenance
-  is the owner's screenshots, **not** an independently audited hosted git SHA.
+  [Streamlit captures](assets/streamlit-overview-20261230.png)
+  show the Overview, [Market state](assets/streamlit-market-state-20261230.png)
+  and [Pipeline](assets/streamlit-pipeline-20261230.png) portions of the actual
+  application UI on 30 December 2026. They are not AI mockups. Their visual provenance
+  is a Chromium capture of a local run, **not** an independently audited hosted git SHA.
 - Current source contains a router and **eight research pages**. Ordinary viewing reads
   derived reports, the bundled model and a bounded 4,970-row feature sample from
   [results/](../results/); it does not fetch live financial prices or query the cloud.
@@ -20,7 +20,7 @@ unverified exact-commit deployment status. [Latest recorded checks](VERIFICATION
   compares the new models on shared periods.
 - The default prediction artifact is **LightGBM v3**. The **v4 ensemble** submitted to
   Kaggle is separate; showing the prediction UI does not prove that it serves v4.
-- The current interface uses the official Drive NEXUS 2.0 logos and palette.
+- The current interface uses the official Drive NEXUSENA 2.0 logos and palette.
   [Brand identity and asset provenance](BRAND_IDENTITY.md).
 
 ## Keep measurement scopes separate
@@ -40,7 +40,7 @@ Neither a screenshot nor headless rendering proves numerical reproduction or tra
 ## Visual acceptance boundary
 
 The browser bridge could not attach during the 22 October independent audit.
-Owner-provided desktop screenshots from 6 November have now been published, but
+Desktop screenshots from a local run on 30 December have been published, but
 there has been no fresh independent browser inspection of all deployed routes
 or exact-commit certification. Runtime-only Streamlit rendering and Docker/API
 checks from the earlier pass remain recorded in [verification](VERIFICATION.md).

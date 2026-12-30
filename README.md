@@ -1,6 +1,6 @@
-# NEXUS · MSCapital Market Forecasting
+# NEXUSENA · MSCapital Market Forecasting
 
-<p align="right"><img src="docs/assets/nexus-official-midnight.svg" alt="NEXUS Official Midnight brand" width="220"></p>
+<p align="right"><img src="docs/assets/nexusena-official-midnight.svg" alt="NEXUSENA Official Midnight brand" width="220"></p>
 
 [![Live dashboard](https://img.shields.io/badge/dashboard-live-3FBFA8.svg)](https://ms-capital-market-forecasting-mfy6rngulq4fpaovzrhntf.streamlit.app/)
 [![CI](https://github.com/senanurcetin/ms-capital-market-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/senanurcetin/ms-capital-market-forecasting/actions/workflows/ci.yml)
@@ -45,22 +45,22 @@ prior-fold calibrated blend.
 
 **▶ [Open the Streamlit dashboard](https://ms-capital-market-forecasting-mfy6rngulq4fpaovzrhntf.streamlit.app/)** — eight research pages, including source provenance and a downloadable evidence report.
 
-These **three genuine Streamlit application screenshots** were provided directly by
-the project owner on **6 November 2026**. They replace the old source-rendered
-placeholder. The visible data describes historical research, not live market
+These **three genuine Streamlit application screenshots** were captured with
+Chromium from a local run of this repository on **30 December 2026**, after the NEXUSENA
+rename. They replace the owner-supplied captures of 6 November 2026. The visible data describes historical research, not live market
 trading or an independently audited deployment commit.
 
 **Overview — research metrics and model comparison**
 
-![Actual MSCapital Streamlit overview, showing walk-forward CV, hold-out, leaderboard results and model comparison](docs/assets/streamlit-overview-20261106.png)
+![Actual MSCapital Streamlit overview, showing walk-forward CV, hold-out, leaderboard results and model comparison](docs/assets/streamlit-overview-20261230.png)
 
 **Market state — feature-sample distribution and monthly volatility**
 
-![Actual MSCapital Streamlit market microstructure page, including target distribution and target volatility across 71 months](docs/assets/streamlit-market-state-20261106.png)
+![Actual MSCapital Streamlit market microstructure page, including target distribution and target volatility across 71 months](docs/assets/streamlit-market-state-20261230.png)
 
 **Pipeline — architecture displayed inside the Streamlit app**
 
-![Actual MSCapital Streamlit page showing the project data and forecasting pipeline architecture](docs/assets/streamlit-pipeline-20261106.png)
+![Actual MSCapital Streamlit page showing the project data and forecasting pipeline architecture](docs/assets/streamlit-pipeline-20261230.png)
 
 - [Portfolio case study](https://senanur-cetin.vercel.app/projects/mscapital-market-forecasting) · [dashboard capture notes](docs/DASHBOARD_EVIDENCE.md)
 - Model on Hugging Face: [senanurcetin/ms-capital-market-forecasting](https://huggingface.co/senanurcetin/ms-capital-market-forecasting) — the v4 ensemble, the model card and every result file
@@ -108,7 +108,7 @@ historical blend. [Validation protocol](docs/VALIDATION.md).
 ### Architecture
 
 Kaggle Feather files → Arrow/Parquet projections → BigQuery staging/features → local model
-training → derived results → NEXUS Streamlit and self-contained HTML reports.
+training → derived results → NEXUSENA Streamlit and self-contained HTML reports.
 [Architecture diagram](docs/architecture.svg).
 
 The [warehouse audit](results/warehouse_audit.json) covers 22 tables, nine metadata
@@ -125,7 +125,7 @@ source hashes are recorded in [publication readback](results/kaggle_publications
 - **The hold-out is one lucky stretch** (83rd percentile of period difficulty); a single contiguous period underrepresents variation across periods.
 - **The served model is not the leaderboard model.** The dashboard serves LightGBM v3; the v4 ensemble earned the +0.129 leaderboard score. See the [model card](MODEL_CARD.md).
 - **Scores are historical.** The revalidation is retrospective: no hold-out remeasurement, no model promotion, no new competition score.
-- **The three screenshots are owner-supplied Streamlit interface captures (6 November 2026)**, not AI-generated imagery or a live-market feed. They do not certify the exact deployed commit, ongoing availability, or newly validated model scores.
+- **The three screenshots are Streamlit interface captures from a local run (30 December 2026)**, not AI-generated imagery or a live-market feed. They do not certify the exact deployed commit, ongoing availability, or newly validated model scores.
 - **Cloud rebuilds cost money.** The client caps individual queries, full feature downloads exceed the default query ceiling, and a zero monthly bill is not guaranteed. [Cost boundaries](docs/INTEGRATIONS.md#cost-boundaries).
 
 ## Licence

@@ -28,10 +28,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import streamlit as st  # noqa: E402
 
-st.set_page_config(page_title="MSCapital · NEXUS Research", page_icon=":material/query_stats:", layout="wide")
+st.set_page_config(page_title="MSCapital · NEXUSENA Research", page_icon=":material/query_stats:", layout="wide")
 
-st.logo(str(Path(__file__).resolve().parents[1] / "docs/assets/nexus-official-midnight.svg"), size="large")
-st.sidebar.caption("NEXUS / APPLIED DATA SCIENCE")
+st.logo(str(Path(__file__).resolve().parents[1] / "docs/assets/nexusena-official-midnight.svg"), size="large")
+st.sidebar.caption("NEXUSENA / APPLIED DATA SCIENCE")
 st.sidebar.caption("Historical research · non-commercial")
 
 PAGES = Path(__file__).parent / "pages"

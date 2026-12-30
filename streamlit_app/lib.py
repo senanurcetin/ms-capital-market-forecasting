@@ -174,16 +174,16 @@ def inject_dashboard_theme() -> None:
 
 def page_header(title: str, subtitle: str = "") -> None:
     inject_dashboard_theme()
-    logo = Path(__file__).resolve().parents[1] / "docs/assets/nexus-official-transparent.svg"
+    logo = Path(__file__).resolve().parents[1] / "docs/assets/nexusena-official-transparent.svg"
     encoded = base64.b64encode(logo.read_bytes()).decode("ascii")
     st.markdown(
-        f'<img src="data:image/svg+xml;base64,{encoded}" alt="NEXUS" '
+        f'<img src="data:image/svg+xml;base64,{encoded}" alt="NEXUSENA" '
         'width="210" height="63" style="object-fit:contain;object-position:left;'
         'max-width:100%;background:#0B0F19;border-radius:8px">',
         unsafe_allow_html=True,
     )
     st.markdown(
-        '<span class="ms-report-eyebrow">NEXUS / MSCAPITAL / QUANTITATIVE RESEARCH</span>',
+        '<span class="ms-report-eyebrow">NEXUSENA / MSCAPITAL / QUANTITATIVE RESEARCH</span>',
         unsafe_allow_html=True,
     )
     st.title(title)
