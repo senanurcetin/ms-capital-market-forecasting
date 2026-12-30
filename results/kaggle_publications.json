@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-21T19:41:44.807598+00:00",
+  "checked_at": "2026-12-30T18:22:05+00:00",
   "publications": [
     {
       "id": "senanuretin/ms-capital-four-experiments-that-did-not-help",
@@ -7,9 +7,10 @@
       "status": "pass",
       "latest_run_status": "COMPLETE",
       "source_matches": true,
-      "source_sha256": "bdcb6aeb7c566a3bf78c4eed482bf4a04cdd7e1def2250cb03ed6c6d12744aef",
+      "source_sha256": "d62f66a8651273a3029fe9288f18f7ff1c59b2f52e40a9acc4745c41d054a89c",
       "public": true,
-      "scope": "Re-execution of historical result analysis; no full model retraining or submission"
+      "scope": "Re-execution of historical result analysis; no full model retraining or submission",
+      "published_version": 3
     },
     {
       "id": "senanuretin/ms-capital-my-hold-out-was-a-lucky-stretch",
@@ -17,9 +18,10 @@
       "status": "pass",
       "latest_run_status": "COMPLETE",
       "source_matches": true,
-      "source_sha256": "0f16848456bb21b88a44cef83c03b93bf3e56824e632b21f60887c312764499a",
+      "source_sha256": "3d4f91bb6659f5a687d0e4c1c62ee3afb095b39897587437f7129f5b250f7d68",
       "public": true,
-      "scope": "Re-execution of historical result analysis; no full model retraining or submission"
+      "scope": "Re-execution of historical result analysis; no full model retraining or submission",
+      "published_version": 6
     }
   ],
   "status": "pass"
