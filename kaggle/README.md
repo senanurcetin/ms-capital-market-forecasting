@@ -1,4 +1,4 @@
-# NEXUS Kaggle publications
+# NEXUSENA Kaggle publications
 
 These folders contain the source and metadata of the two existing public notebooks.
 Both were updated with the validation correction and re-executed on Kaggle CPU on

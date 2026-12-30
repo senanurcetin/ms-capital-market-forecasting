@@ -15,7 +15,7 @@ which commit the public Streamlit deployment currently serves.
 | Docker | API and dashboard images built successfully |
 | API artifact compatibility | Synthetic model trained, loaded and served through the API image |
 | Published evidence | Historical headline metrics reconcile; full-data summary, CSV, run hashes and shared-fold comparisons are checked separately |
-| Official NEXUS identity | Three official SVG hashes are covered by regression checks; their source is documented in [brand provenance](BRAND_IDENTITY.md) |
+| Official NEXUSENA identity | Three official SVG hashes are covered by regression checks; their source is documented in [brand provenance](BRAND_IDENTITY.md) |
 | Kaggle | Both corrected public notebooks completed execution and matched the versioned cell sources; [readback snapshot](../results/kaggle_publications.json) |
 | BigQuery | 22 tables inspected and nine metadata contracts passed on 20 October; [dated warehouse report](../results/warehouse_audit.json) |
 | Full-data revalidation | Completed on 21 October: 1,257,637 source rows, 292 features, no sampling; [protocol, results and hashes](REVALIDATION.md) |

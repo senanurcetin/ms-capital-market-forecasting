@@ -1,19 +1,19 @@
-# NEXUS identity
+# NEXUSENA identity
 
 [Documentation index](README.md)
 
 Owner: Senanur Çetin. Product label: **MSCapital Market Forecasting**.
-Context: NEXUS applied data science, non-commercial quantitative research.
+Context: NEXUSENA applied data science, non-commercial quantitative research.
 All interface and technical documentation text is English-first.
 
-Official source: Google Drive `Logo/NEXUS_Identity_2_0`, approved cyan–blue–lavender–violet X.
+Official source: Google Drive `Logo/NEXUSENA_Identity_2_0`, approved cyan–blue–lavender–violet X.
 The source pack README identifies the third Figma variant as the approved concept.
 
 | Asset | Repository path | Use |
 |---|---|---|
-| Official transparent wordmark | `docs/assets/nexus-official-transparent.svg` | Streamlit header/sidebar and embedded static report |
-| Official X mark | `docs/assets/nexus-official-mark.svg` | Compact identity |
-| Official midnight wordmark | `docs/assets/nexus-official-midnight.svg` | Existing README and historical presentation |
+| Official transparent wordmark | `docs/assets/nexusena-official-transparent.svg` | Streamlit header/sidebar and embedded static report |
+| Official X mark | `docs/assets/nexusena-official-mark.svg` | Compact identity |
+| Official midnight wordmark | `docs/assets/nexusena-official-midnight.svg` | Existing README and historical presentation |
 
 The transparent logo and X mark were copied directly from the owner's mounted Google
 Drive, using files discovered through the connected Drive Logo folder. Do not redraw

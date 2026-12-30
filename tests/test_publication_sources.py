@@ -60,11 +60,11 @@ def test_active_surfaces_do_not_claim_independent_agreement():
         assert "does not establish independent validation" in normalised or "does not validate either estimate independently" in normalised
 
 
-def test_official_nexus_identity_assets_are_preserved():
+def test_official_nexusena_identity_assets_are_preserved():
     expected = {
-        "nexus-official-transparent.svg": "143788fc114348b03bcef5285c134d63135bd7dbd908380e973596f743c9f45b",
-        "nexus-official-mark.svg": "62b6f2a3b306b4c969098f92dfb578ef7ca20373b202872782c70ec8e1dd1dbe",
-        "nexus-official-midnight.svg": "c31c9df29384ea3d75587a757a7b28386e66e41c1b52ce072887df1cbf00d6bd",
+        "nexusena-official-transparent.svg": "8dc9b07958e30bae37672d9e3de22f82b018182e69b0823628e6e6f3fd26c8d8",
+        "nexusena-official-mark.svg": "dee79f9dc80fc41333eba8066dab07dfae54cc97c289e3b48bda812647b6ce77",
+        "nexusena-official-midnight.svg": "a9484455fdb854977bd62c84a583573f61e5a9875ebc864c95aafe3f662d0317",
     }
     import hashlib
 

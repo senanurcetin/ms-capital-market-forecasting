@@ -204,7 +204,7 @@ def build() -> Path:
     lb_score = optional_score(lb.get("our_score"))
     capture = html.escape(str(lb.get("captured", "unavailable")))
     debiased = score_text(optional_score(period_meta.get("debiased")))
-    logo = base64.b64encode((ROOT / "docs/assets/nexus-official-transparent.svg").read_bytes()).decode("ascii")
+    logo = base64.b64encode((ROOT / "docs/assets/nexusena-official-transparent.svg").read_bytes()).decode("ascii")
 
     hyps = pd.DataFrame([
         ("The hold-out was a lucky period", "fix the model, score every period in turn",
@@ -233,8 +233,8 @@ def build() -> Path:
     parts: list[str] = []
     parts.append(f"""
 <header>
-  <img class="brand" src="data:image/svg+xml;base64,{logo}" alt="NEXUS" width="240" height="72">
-  <p class="eyebrow">NEXUS / APPLIED DATA SCIENCE / QUANTITATIVE RESEARCH</p>
+  <img class="brand" src="data:image/svg+xml;base64,{logo}" alt="NEXUSENA" width="240" height="72">
+  <p class="eyebrow">NEXUSENA / APPLIED DATA SCIENCE / QUANTITATIVE RESEARCH</p>
   <h1>MSCapital — Real Financial Market Forecasting</h1>
   <p class="sub">Short-horizon return prediction from market microstructure.
      804.5M raw rows reduced to a scored model on a 16 GB laptop.</p>

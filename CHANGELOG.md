@@ -18,12 +18,12 @@ Notable changes to the code, the serving API and the published results. The form
   an opt-in metadata-only integration workflow and a shorter README with preserved research history.
 
 ### Added
-- NEXUS research evidence page with per-file source labels, metric reconciliation and a
+- NEXUSENA research evidence page with per-file source labels, metric reconciliation and a
   downloadable SHA-256 inventory. Offline CLI audit is also run in CI.
 - Documentation index, reproducibility guide, integration/cost boundaries and official brand provenance.
 
 ### Changed
-- Official NEXUS 2.0 wordmark and palette across the research interface and offline report.
+- Official NEXUSENA 2.0 wordmark and palette across the research interface and offline report.
 - Static headline cards now read the captured leaderboard and show unavailable evidence as a dash.
 - BigQuery clients enforce a default 1 GB per-query ceiling, including shape feature queries.
 - Consolidated setup and experiment commands into one operations reference; retained executed research evidence.

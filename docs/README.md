@@ -1,6 +1,6 @@
 # MSCapital research documentation
 
-NEXUS applied data science portfolio. This is a non-commercial research project with
+NEXUSENA applied data science portfolio. This is a non-commercial research project with
 historical evaluation evidence, not a subscription product or a market data service.
 
 | Reader task | Authoritative document |
@@ -12,7 +12,7 @@ historical evaluation evidence, not a subscription product or a market data serv
 | Run experiments or manage model releases | [Operations reference](OPERATIONS.md) |
 | Understand the served model and evaluation windows | [Model card](../MODEL_CARD.md) |
 | Review interface and screenshot evidence | [Dashboard evidence](DASHBOARD_EVIDENCE.md) |
-| Reuse the approved logo and palette | [NEXUS identity](BRAND_IDENTITY.md) |
+| Reuse the approved logo and palette | [NEXUSENA identity](BRAND_IDENTITY.md) |
 | Review checks and live integration limitations | [Verification record](VERIFICATION.md) |
 | Inspect validation corrections and uncertainty | [Validation protocol](VALIDATION.md) |
 | Inspect the completed fixed-fit full-data run | [Revalidation results and immutable run evidence](REVALIDATION.md) |
